@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Local SQLite databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Operating-system files
+.DS_Store
+Thumbs.db
