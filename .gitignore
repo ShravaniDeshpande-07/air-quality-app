@@ -244,3 +244,4 @@ dist/
 # Operating-system files
 .DS_Store
 Thumbs.db
+openaq_location_11613_measurments.csv

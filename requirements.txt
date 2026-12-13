@@ -1,0 +1,4 @@
+httpx
+fastapi
+uvicorn
+APScheduler>=3.10,<4
